@@ -629,7 +629,7 @@
 <rect width="1200" height="410" rx="26" fill="url(#grid)"/>
 <g transform="translate(66 14)">
 <g stroke="#86e4d7" stroke-width="2.6" fill="none" stroke-linejoin="round"><path d="M0 66l16-9 16 9v18l-16 9L0 84zM0 66l16 9 16-9M16 75v18M8 62l16 9"/></g>
-<text fill="#94dfd8" x="52" y="82" font-family="Helvetica Neue,Arial,sans-serif" letter-spacing="3.1" font-size="18" font-weight="600">ТЕРМЕХ ДЛЯ MAC</text>
+<text fill="#94dfd8" x="52" y="82" font-family="Helvetica Neue,Arial,sans-serif" letter-spacing="3.1" font-size="18" font-weight="600">ТЕОРЕТИЧЕСКАЯ МЕХАНИКА</text>
 <text font-family="Helvetica Neue,Helvetica,Arial,sans-serif" fill="#f3f6f7" font-size="94" x="-4" y="202" font-weight="700" letter-spacing="-4">Mechanical</text>
 <text font-family="Georgia,Times New Roman,serif" font-style="italic" fill="#ffc177" x="-2" y="307" font-size="116" letter-spacing="-4">Sandbox</text>
 </g>

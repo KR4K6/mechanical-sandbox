@@ -18,8 +18,6 @@ import {
   FileDown,
   Check,
   FolderClosed,
-  Monitor,
-  Apple,
 } from "lucide-react";
 import { blank, uid, samples, validate, download, type Project } from "./model";
 import { mac } from "./mac";
@@ -419,7 +417,7 @@ export default function App() {
               </div>
             )}
             <footer>
-              Mechanical Sandbox · {mac ? "0.1.1 для macOS" : "0.1"}{" "}
+              Mechanical Sandbox · {mac ? "0.1.1" : "0.1"}{" "}
               <button
                 className="getapp"
                 onClick={() => show("Скачать приложение")}
@@ -529,8 +527,8 @@ export default function App() {
                     href={`./Mechanical-Sandbox-${s}.zip`}
                     download
                   >
-                    {i ? <Apple /> : <Monitor />}
-                    {s} · ZIP <Download />
+                    <FileDown />
+                    ZIP · {i ? "Start.command" : "Start.cmd"}
                   </a>
                 ))}
               </>
